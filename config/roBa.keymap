@@ -11,11 +11,6 @@
     quick-tap-ms = <200>;
 };
 
-&msc {
-    time-to-max-speed-ms = <250>;
-    acceleration-exponent = <2>;
-};
-
 &trackball {
     automouse-layer = <2>;
     scroll-layers = <3>;
@@ -168,7 +163,7 @@
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
 
-            tap-ms = <5>;
+            tap-ms = <20>;
         };
 
         //        lt_to_layer_0: lt_to_layer_0 {
